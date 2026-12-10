@@ -1,0 +1,8 @@
+{
+  "name": "race_webhooks",
+  "version": "1.0.0",
+  "description": "Custom POST webhook endpoints for WLED",
+  "build": {
+    "libArchive": false
+  }
+}
